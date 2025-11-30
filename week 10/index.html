@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Technical Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <h1>Python Technical Documentation</h1>
+        <p class="subtitle">A quick guide to Python basics</p>
+    </header>
+
+    <div class="container">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <h2>Contents</h2>
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#install">Installation</a></li>
+                <li><a href="#syntax">Basic Syntax</a></li>
+                <li><a href="#variables">Variables &amp; Data Types</a></li>
+                <li><a href="#control">Control Flow</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#collections">Lists &amp; Dictionaries</a></li>
+                <li><a href="#files">File Handling</a></li>
+                <li><a href="#errors">Error Handling</a></li>
+                <li><a href="#modules">Modules &amp; Packages</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </nav>
+
+        <!-- RIGHT CONTENT -->
+        <main class="content">
+
+            <section id="intro">
+                <h2>1. Introduction</h2>
+                <p>
+                    Python is a high-level, interpreted programming language known for its simple syntax
+                    and strong community support. It is widely used for web development, data science,
+                    automation, scripting, artificial intelligence, and more.
+                </p>
+                <p>
+                    This documentation will walk you through the core concepts you need to start coding
+                    in Python.
+                </p>
+            </section>
+
+            <section id="install">
+                <h2>2. Installation</h2>
+                <p>
+                    To install Python:
+                </p>
+                <ol>
+                    <li>Visit the official website <code>python.org</code>.</li>
+                    <li>Download the latest stable version for your operating system.</li>
+                    <li>Run the installer and choose the option <code>"Add Python to PATH"</code> if available.</li>
+                    <li>After installation, open a terminal or command prompt and type <code>python --version</code> to confirm.</li>
+                </ol>
+            </section>
+
+            <section id="syntax">
+                <h2>3. Basic Syntax</h2>
+                <p>
+                    Python code is organized using indentation instead of curly braces. A typical
+                    Python program might look like this:
+                </p>
+<pre><code># This is a comment
+print("Hello, World!")
+
+if 5 &gt; 3:
+    print("Five is greater than three")
+</code></pre>
+                <p>
+                    Indentation (spaces or tabs) is critical in Python because it defines code blocks.
+                </p>
+            </section>
+
+            <section id="variables">
+                <h2>4. Variables &amp; Data Types</h2>
+                <p>
+                    In Python, you do not need to declare variable types explicitly. The interpreter
+                    figures it out automatically.
+                </p>
+<pre><code>name = "Alice"      # string
+age = 21            # integer
+height = 5.6        # float
+is_student = True   # boolean
+</code></pre>
+                <p>
+                    Common built-in data types include:
+                </p>
+                <ul>
+                    <li><code>int</code> – integers</li>
+                    <li><code>float</code> – decimal numbers</li>
+                    <li><code>str</code> – strings (text)</li>
+                    <li><code>bool</code> – boolean values (<code>True</code> or <code>False</code>)</li>
+                </ul>
+            </section>
+
+            <section id="control">
+                <h2>5. Control Flow</h2>
+                <p>Control flow statements allow you to make decisions and repeat actions.</p>
+
+                <h3>If / Elif / Else</h3>
+<pre><code>temperature = 28
+
+if temperature &gt; 30:
+    print("It's hot")
+elif temperature &gt; 20:
+    print("It's warm")
+else:
+    print("It's cold")
+</code></pre>
+
+                <h3>Loops</h3>
+<pre><code># For loop
+for i in range(5):
+    print(i)
+
+# While loop
+count = 0
+while count &lt; 3:
+    print("Count:", count)
+    count += 1
+</code></pre>
+            </section>
+
+            <section id="functions">
+                <h2>6. Functions</h2>
+                <p>
+                    Functions are reusable blocks of code that perform a specific task.
+                </p>
+<pre><code>def greet(name):
+    print("Hello,", name)
+
+greet("Alice")
+greet("Bob")
+</code></pre>
+                <p>
+                    Functions can also return values:
+                </p>
+<pre><code>def add(a, b):
+    return a + b
+
+result = add(3, 4)
+print(result)
+</code></pre>
+            </section>
+
+            <section id="collections">
+                <h2>7. Lists &amp; Dictionaries</h2>
+                <h3>Lists</h3>
+<pre><code>fruits = ["apple", "banana", "cherry"]
+fruits.append("orange")
+print(fruits[0])      # first item
+</code></pre>
+
+                <h3>Dictionaries</h3>
+<pre><code>student = {
+    "name": "Ali",
+    "age": 20,
+    "major": "Computer Science"
+}
+
+print(student["name"])
+</code></pre>
+                <p>
+                    Lists are ordered collections of items, while dictionaries store data as
+                    key–value pairs.
+                </p>
+            </section>
+
+            <section id="files">
+                <h2>8. File Handling</h2>
+                <p>
+                    Python makes it easy to work with files using the built-in <code>open()</code> function.
+                </p>
+<pre><code># Writing to a file
+with open("example.txt", "w") as f:
+    f.write("Hello from Python!")
+
+# Reading from a file
+with open("example.txt", "r") as f:
+    content = f.read()
+    print(content)
+</code></pre>
+            </section>
+
+            <section id="errors">
+                <h2>9. Error Handling</h2>
+                <p>
+                    You can handle errors gracefully using <code>try</code> and <code>except</code> blocks.
+                </p>
+<pre><code>try:
+    number = int(input("Enter a number: "))
+    print("You entered:", number)
+except ValueError:
+    print("That was not a valid integer.")
+</code></pre>
+            </section>
+
+            <section id="modules">
+                <h2>10. Modules &amp; Packages</h2>
+                <p>
+                    A module is simply a Python file that you can import and reuse. Python also
+                    provides many built-in modules.
+                </p>
+<pre><code>import math
+
+print(math.sqrt(16))
+</code></pre>
+                <p>
+                    You can install external packages using <code>pip</code>:
+                </p>
+<pre><code>pip install requests
+</code></pre>
+            </section>
+
+            <section id="conclusion">
+                <h2>11. Conclusion</h2>
+                <p>
+                    This documentation introduced the basics of Python: installation, syntax,
+                    variables, control flow, functions, collections, files, error handling, and modules.
+                    With these foundations, you can start exploring more advanced topics such as
+                    object-oriented programming, web frameworks, and data science libraries.
+                </p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>Python Technical Documentation &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
